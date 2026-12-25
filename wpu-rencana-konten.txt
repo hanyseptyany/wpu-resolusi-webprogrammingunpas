@@ -11,3 +11,5 @@ RENCANA KONTEN WPU
 - Interview
 - Vlogs
 - Python
+-Java
+-C++
